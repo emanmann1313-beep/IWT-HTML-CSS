@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARTVERSE | Digital Art Gallery</title>
+<style>
+* { box-sizing: border-box; }
+@page { size: A4 portrait; margin: 0; }
+:root {
+    --cream: #f3eee5;
+    --dark: #25231f;
+    --brown: #b7664b;
+    --muted: #625a50;
+    --line: #d5c9b8;
+}
+html, body { margin: 0; padding: 0; }
+body { font-family: Georgia, serif; background: #ddd; color: var(--dark); }
+.page { width: 210mm; height: 297mm; padding: 12mm; margin: auto; background: var(--cream); display: flex; flex-direction: column; gap: 14px; overflow: hidden; }
+/* Navigation */
+nav { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+.logo { font-size: 29px; font-weight: bold; letter-spacing: -2px; }
+.logo span { color: var(--brown); }
+.links { display: flex; gap: 20px; }
+.links a { font-family: Arial, sans-serif; font-size: 11px; color: var(--dark); text-decoration: none; transition: color .3s; }
+.links a:hover { color: var(--brown); }
+/* Hero */
+.hero { display: flex; align-items: center; gap: 22px; min-height: 225px; }
+.hero-text { flex: 1; animation: slideIn 1s ease; }
+.label { font-family: Arial, sans-serif; font-size: 10px; letter-spacing: 2px; color: var(--brown); font-weight: bold; }
+.hero h1 { font-size: 42px; line-height: 1.05; letter-spacing: -2px; margin: 15px 0; }
+.hero p { font-family: Arial, sans-serif; font-size: 12px; line-height: 1.7; color: var(--muted); }
+.hero-image { width: 45%; height: 225px; object-fit: cover; border-radius: 90px 90px 5px 5px; background: #e6d7c7; animation: reveal 1.5s ease; transition: transform .5s; }
+.hero-image:hover { transform: scale(1.04); }
+.btn { display: inline-block; background: var(--dark); color: white; padding: 11px 17px; font-family: Arial, sans-serif; font-size: 11px; text-decoration: none; margin-top: 12px; transition: background .3s, transform .3s; }
+.btn:hover { background: var(--brown); transform: translateY(-4px); }
+/* Section Heading */
+.section-title { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 10px; }
+.section-title h2 { font-size: 25px; margin: 0; }
+.section-title span { font-family: Arial, sans-serif; color: var(--brown); font-size: 11px; }
+/* Gallery */
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+.art { background: #fffaf3; padding: 10px; border: 1px solid var(--line); transition: transform .4s, box-shadow .4s; }
+.art:hover { transform: translateY(-7px) rotate(1deg); box-shadow: 0 10px 20px #0002; }
+.art img { display: block; width: 100%; height: 130px; object-fit: cover; background: #e6d7c7; transition: filter .4s, transform .4s; }
+.art img:hover { filter: saturate(1.3); transform: scale(1.02); }
+.art h3 { font-size: 16px; margin: 9px 0 4px; }
+.art p { font-family: Arial, sans-serif; color: var(--muted); font-size: 11px; margin: 0; }
+/* Quote */
+.quote { background: #e6d7c7; padding: 20px; text-align: center; border-left: 5px solid var(--brown); animation: fadeIn 2s ease; }
+.quote h2 { font-size: 22px; font-style: italic; margin: 0 0 10px; }
+.quote p { font-family: Arial, sans-serif; font-size: 11px; color: var(--muted); margin: 0; }
+/* Information */
+.info { display: flex; gap: 15px; flex: 1; min-height: 0; }
+.info-box { flex: 1; background: #fffaf3; padding: 16px; border: 1px solid var(--line); transition: border-color .3s; }
+.info-box h3 { font-size: 17px; margin: 0 0 12px; }
+.info-box p { font-family: Arial, sans-serif; font-size: 11px; line-height: 1.7; color: var(--muted); }
+.info-box:hover { border-color: var(--brown); }
+/* Footer */
+footer { display: flex; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 12px; font-family: Arial, sans-serif; font-size: 10px; color: var(--muted); }
+/* Animations */
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-30px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@keyframes reveal {
+    from { opacity: 0; transform: scale(.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+/* Responsive Mobile */
+@media screen and (max-width: 650px) {
+    .page { width: 100%; height: auto; min-height: 100vh; }
+    .hero { flex-direction: column; }
+    .hero-image { width: 100%; }
+    .gallery { grid-template-columns: 1fr; }
+    .info { flex-direction: column; }
+    .hero h1 { font-size: 34px; }
+    nav { flex-wrap: wrap; gap: 12px; }
+}
+/* A4 Print */
+@media print {
+    html, body { width: 210mm; height: 297mm; background: white; }
+    .page { width: 210mm; height: 297mm; margin: 0; box-shadow: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    .hero { flex-direction: row; }
+    .hero-image { width: 45%; }
+    .gallery { grid-template-columns: 1fr 1fr; }
+    .info { flex-direction: row; }
+    *, *::before, *::after { animation: none !important; transform: none !important; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+<nav>
+    <div class="logo">ARTVERSE<span>.</span></div>
+    <div class="links">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+    </div>
+</nav>
+<section class="hero" id="home">
+    <div class="hero-text">
+        <div class="label">CURATED COLLECTION / 2026</div>
+        <h1>Art beyond boundaries.</h1>
+        <p>Step into a world of imagination. Explore a digital collection of inspiring artworks, creative expressions and modern design.</p>
+        <a href="#gallery" class="btn">EXPLORE COLLECTION</a>
+    </div>
+    <img class="hero-image" src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=700" onerror="this.onerror=null;this.src='https://placehold.co/700x900/e6d7c7/625a50?text=Featured+Artwork';" alt="Featured gallery artwork">
+</section>
+<div class="section-title" id="gallery">
+    <h2>Selected Works</h2>
+    <span>01 / THE COLLECTION</span>
+</div>
+<section class="gallery">
+    <article class="art">
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600" onerror="this.onerror=null;this.src='https://placehold.co/600x400/e6d7c7/625a50?text=Abstract+Art';" alt="Abstract artwork">
+        <h3>The Shape of Silence</h3>
+        <p>Abstract Expression / Digital Collection</p>
+    </article>
+    <article class="art">
+        <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=600" onerror="this.onerror=null;this.src='https://placehold.co/600x400/e6d7c7/625a50?text=Modern+Painting';" alt="Modern painting">
+        <h3>Beyond the Horizon</h3>
+        <p>Modern Painting / Visual Exploration</p>
+    </article>
+    <article class="art">
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600&sat=-50" onerror="this.onerror=null;this.src='https://placehold.co/600x400/c18467/ffffff?text=Creative+Artwork';" alt="Creative abstract artwork">
+        <h3>Colours of Imagination</h3>
+        <p>Creative Expression / Contemporary Art</p>
+    </article>
+    <article class="art">
+        <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=600" onerror="this.onerror=null;this.src='https://placehold.co/600x400/e6d7c7/625a50?text=Gallery+Painting';" alt="Gallery painting">
+        <h3>Dreams in Motion</h3>
+        <p>Digital Inspiration / Artistic Journey</p>
+    </article>
+</section>
+<section class="quote">
+    <h2>"Every artwork tells a story."</h2>
+    <p>Discover creativity through colour, imagination, emotion and expression.</p>
+</section>
+<section class="info" id="about">
+    <div class="info-box">
+        <h3>About ARTVERSE</h3>
+        <p>ARTVERSE is a conceptual digital gallery that celebrates modern creativity, artistic exploration and visual storytelling.</p>
+    </div>
+    <div class="info-box">
+        <h3>Our Creative Vision</h3>
+        <p>We believe art connects people, inspires ideas and encourages everyone to explore new forms of creative expression.</p>
+    </div>
+</section>
+<footer>
+    <span>ARTVERSE DIGITAL GALLERY © 2026</span>
+    <span>IWT PRACTICAL 33-34</span>
+</footer>
+</main>
+</body>
+</html>

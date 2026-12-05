@@ -1,0 +1,31 @@
+Practical 17 - CSS Animations
+
+
+
+Aim: Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements. 
+
+Theory: CSS transforms, transitions and animations are used to add movement and visual effects to webpage elements. They make websites more attractive and interactive.
+
+CSS Transform: Changes the position, size, shape or rotation of an element.
+
+translate(): Moves an element along the X-axis or Y-axis.
+
+rotate(): Rotates an element at a specified angle.
+
+scale(): Increases or decreases the size of an element.
+
+skew(): Tilts an element along an axis.
+
+CSS Transition: Creates a smooth change between two property values.
+
+transition-duration: Specifies how long the transition takes.
+
+transition-delay: Defines when the transition should start.
+
+CSS Animation: Adds movement and effects to elements without requiring user interaction.
+
+@keyframes: Defines the different stages of an animation.
+
+animation-name: Specifies the name of the animation.
+
+animation-iteration-count: Defines how many times an animation repeats.

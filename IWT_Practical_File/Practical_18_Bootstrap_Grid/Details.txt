@@ -1,0 +1,29 @@
+Practical 18 - Bootstrap Grid
+
+
+
+Aim: Develop a web page layout using Bootstrap Grid System and Utility Classes. 
+
+Theory: Bootstrap is a popular CSS framework used to create responsive and mobile-friendly websites. It provides predefined classes and components that make webpage designing easier and faster.
+
+Bootstrap: A front-end framework used to design responsive webpages.
+
+Grid System: Divides a webpage into 12 columns to organize content.
+
+Container: Provides a fixed-width or fluid-width area for webpage content.
+
+Rows: Used to create horizontal groups of columns.
+
+Columns: Arrange content inside rows.
+
+Responsive Classes: Adjust column sizes according to different screen sizes.
+
+Utility Classes: Predefined classes used to apply CSS properties quickly.
+
+Spacing Classes: Control margins and padding.
+
+Color Classes: Apply background and text colors.
+
+Display Classes: Control the display behavior of elements.
+
+Bootstrap Grid System and Utility Classes help create well-organized, responsive and attractive webpage layouts with less CSS code.

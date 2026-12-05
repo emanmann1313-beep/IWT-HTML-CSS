@@ -1,0 +1,25 @@
+Practical 21 - Browser Testing
+
+
+
+Aim: A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Theory: Responsive web design ensures that a webpage works properly on different devices, browsers and screen sizes. Website testing and optimization help improve compatibility, performance and user experience.
+
+Responsive Design: Makes webpages adjust to different screen sizes.
+
+Cross-Browser Compatibility: Ensures that a webpage works correctly in different browsers.
+
+Browser Testing: Checks webpage appearance and functionality across browsers.
+
+Screen Size Testing: Tests webpage layouts on mobiles, tablets and desktops.
+
+Image Optimization: Reduces image file sizes without significantly affecting quality.
+
+CSS Optimization: Removes unnecessary CSS code to improve loading speed.
+
+Media Resources: Include images, audio and video used on webpages.
+
+Loading Performance: Measures how quickly webpage content loads.
+
+Compatibility Issues: Errors or differences in webpage appearance and functionality across browsers and devices.

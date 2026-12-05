@@ -1,0 +1,21 @@
+Practical 23 - Website Maintenance
+
+
+
+Aim: Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Theory Website maintenance is the process of updating, checking and improving a website after deployment to ensure that it works correctly and remains accessible to users.
+
+Website Updating: Modifying existing webpage content and adding new information.
+
+Broken Links: Links that point to unavailable or incorrect webpages and need correction.
+
+HTML Validation: Checking HTML code for syntax errors and incorrect elements.
+
+CSS Validation: Identifying invalid CSS properties and styling errors.
+
+Accessibility: Ensuring that a website can be used by people with different abilities.
+
+Responsive Testing: Checking whether the website displays correctly on mobiles, tablets and desktops.
+
+Website Optimization: Improving loading speed, performance and usability.

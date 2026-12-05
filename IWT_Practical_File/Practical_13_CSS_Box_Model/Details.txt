@@ -1,0 +1,25 @@
+Practical 13 - CSS Box Model
+
+
+
+Aim: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property. 
+
+Theory: 
+
+CSS (Cascading Style Sheets) is used to style and design HTML webpages. The CSS box model describes how elements are displayed on a webpage.
+
+Margin: Creates space outside an element's border.
+
+Padding: Creates space between the content and border.
+
+Border: Forms an outline around an element.
+
+Background: Sets the background color of an element.
+
+Width: Defines the horizontal size of an element.
+
+Height: Defines the vertical size of an element.
+
+Box-sizing: Controls how the total width and height of an element are calculated. The border-box value includes padding and borders within the specified dimensions.
+
+These properties are used to create properly sized and attractive product/service cards.

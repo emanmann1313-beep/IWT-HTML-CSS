@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body { font: 12px/1.4 Arial, sans-serif; background: #eee; color: #292929; }
+
+.page {
+    width: 194mm;
+    min-height: 280mm;
+    margin: 10px auto;
+    padding: 7mm;
+    background: white;
+    border: 1px solid #ccc;
+}
+
+header { background: #8d2638; color: white; text-align: center; padding: 15px; border-radius: 5px; }
+header h1 { font-size: 25px; letter-spacing: 2px; }
+header p { margin-top: 4px; }
+
+nav { background: #292929; text-align: center; padding: 9px; margin: 8px 0; border-radius: 4px; }
+nav a { color: white; text-decoration: none; margin: 0 17px; font-weight: bold; }
+
+section {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-left: 4px solid #8d2638;
+    border-radius: 4px;
+}
+
+section h2 { color: #8d2638; font-size: 16px; margin-bottom: 8px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+
+.profile-box {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: #f8f1f2;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.avatar { width: 110px; height: 125px; object-fit: cover; object-position: center top; border: 2px solid #8d2638; border-radius: 5px; }
+.profile-box h3 { color: #8d2638; font-size: 18px; }
+.profile-box p { margin: 5px 0; }
+
+table { width: 100%; border-collapse: collapse; text-align: center; }
+th, td { border: 1px solid #ccc; padding: 7px; }
+th { background: #8d2638; color: white; }
+tr:nth-child(even) { background: #f8eeee; }
+
+.skill-box { display: flex; gap: 12px; }
+.card { flex: 1; background: #f8f1f2; padding: 12px; border: 1px solid #e1c5ca; border-radius: 5px; }
+.card h3 { color: #8d2638; margin-bottom: 5px; }
+
+.tags { color: #8d2638; font-weight: bold; background: #f8eeee; padding: 9px; text-align: center; }
+#objective { background: #fff8f8; }
+#contact a { color: #8d2638; font-weight: bold; }
+
+footer { background: #292929; color: white; text-align: center; padding: 10px; margin-top: 10px; }
+
+@media (max-width: 600px) {
+    .page { width: 100%; margin: 0; }
+    .profile-box, .skill-box { flex-direction: column; text-align: center; }
+    nav a { margin: 0 5px; }
+    .avatar { width: 110px; margin: auto; }
+}
+
+@page { size: A4 portrait; margin: 5mm; }
+
+@media print {
+    body { background: white; font-size: 11px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { width: 100%; min-height: 0; margin: 0; padding: 3mm; border: none; }
+    section { margin: 7px 0; padding: 8px; }
+    .avatar { width: 100px; height: 110px; }
+    nav, header, footer { break-inside: avoid; }
+}

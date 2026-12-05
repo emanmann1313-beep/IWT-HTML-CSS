@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lumiere Cafe - Coffee, food and comfort.">
+<title>Lumiere | Premium Cafe</title>
+<style>
+* { box-sizing: border-box; }
+@page { size: A4 portrait; margin: 0; }
+:root { --cream: #f7f0e5; --brown: #4b3028; --tan: #a57954; --light: #eee2d2; --muted: #766153; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #ddd2c5; font-family: Arial, sans-serif; color: var(--brown); }
+.page { width: 210mm; height: 297mm; margin: auto; padding: 8mm; background: var(--cream); display: flex; flex-direction: column; gap: 10px; overflow: hidden; }
+
+/* Header */
+header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 10px; border-bottom: 1px solid #dac9b6; }
+.logo { font-family: Georgia, serif; font-size: 26px; font-weight: bold; letter-spacing: 2px; }
+nav { display: flex; gap: 16px; }
+nav a { text-decoration: none; color: var(--brown); font-size: 11px; }
+nav a:hover { color: var(--tan); }
+
+/* Hero */
+.hero { height: 205px; position: relative; border-radius: 10px; overflow: hidden; background: #765746; flex-shrink: 0; }
+.hero img { width: 100%; height: 100%; object-fit: cover; }
+.hero-content { position: absolute; inset: 0; background: linear-gradient(90deg, #261a15e8, #261a1533); color: white; display: flex; flex-direction: column; justify-content: center; padding: 26px; }
+.eyebrow { color: #e6c4a0; font-size: 10px; letter-spacing: 1.4px; font-weight: bold; }
+.hero h1 { font-family: Georgia, serif; font-size: 30px; line-height: 1.15; max-width: 390px; margin: 10px 0; }
+.hero p { font-size: 11px; line-height: 1.6; max-width: 340px; color: #f0e7df; }
+.button { background: #e6c4a0; color: #39251d; border: 0; border-radius: 4px; padding: 10px 15px; font-size: 11px; font-weight: bold; text-decoration: none; cursor: pointer; display: inline-block; }
+.button:hover { background: white; }
+.section-title { font-family: Georgia, serif; font-size: 21px; margin: 0; }
+
+/* Menu Filters */
+.filters { display: flex; gap: 8px; margin: 12px 0; }
+.filter-btn { padding: 7px 12px; background: white; border: 1px solid #d5c1ad; border-radius: 20px; color: var(--brown); font-size: 10px; cursor: pointer; }
+.filter-btn.active, .filter-btn:hover { background: var(--brown); color: white; }
+
+/* Menu Cards */
+.menu { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.menu-card { background: white; border-radius: 9px; padding: 8px; border: 1px solid #eadbca; transition: transform .25s; }
+.menu-card:hover { transform: translateY(-4px); }
+.menu-card img { width: 100%; height: 95px; object-fit: cover; border-radius: 6px; display: block; }
+.menu-card h3 { font-size: 13px; margin: 8px 0 5px; }
+.menu-card p { color: var(--muted); font-size: 10px; line-height: 1.5; margin: 0 0 6px; }
+.price { font-size: 12px; color: var(--tan); font-weight: bold; }
+.menu-card.hidden { display: none; }
+
+/* About */
+.about { display: grid; grid-template-columns: 1.2fr .8fr; gap: 15px; background: var(--light); padding: 16px; border-radius: 8px; align-items: center; }
+.about h2 { font-family: Georgia, serif; font-size: 19px; margin: 0 0 8px; }
+.about p { color: var(--muted); font-size: 11px; line-height: 1.7; margin: 0; }
+.about-quote { font-family: Georgia, serif; font-size: 19px; font-style: italic; color: #8b6146; text-align: center; }
+
+/* Reservation */
+.booking { background: var(--brown); color: white; padding: 17px; border-radius: 8px; }
+.booking h2 { font-family: Georgia, serif; font-size: 19px; margin: 0 0 10px; }
+.booking form { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 8px; }
+.booking input, .booking select { min-width: 0; width: 100%; border: 1px solid #a68a78; border-radius: 4px; padding: 10px; font-size: 10px; background: #fffaf5; color: var(--brown); }
+.booking button { background: #e6c4a0; color: var(--brown); border: 0; border-radius: 4px; padding: 10px; font-weight: bold; font-size: 10px; cursor: pointer; }
+.booking button:hover { background: white; }
+#bookingMessage { color: #f5d6b2; font-size: 10px; margin: 8px 0 0; }
+
+/* Cafe Experience Section */
+.bottom { flex: 1; min-height: 0; display: grid; grid-template-columns: 42% 58%; background: #e9d9c7; border-radius: 8px; padding: 0; overflow: hidden; }
+.bottom-photo { min-height: 0; overflow: hidden; background: #8b6146; }
+.bottom-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bottom-details { padding: 15px 18px; display: flex; flex-direction: column; justify-content: center; gap: 8px; min-width: 0; }
+.bottom-label { color: #a57954; font-size: 9px; letter-spacing: 1.2px; font-weight: bold; }
+.bottom-details h2 { font-family: Georgia, serif; font-size: 20px; color: #4b3028; margin: 0; }
+.bottom-details p { font-size: 10px; line-height: 1.6; color: #766153; margin: 0; }
+.bottom-features { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 5px; }
+.bottom-features span { background: #f7f0e5; color: #76503d; padding: 7px; border-radius: 5px; font-size: 9px; font-weight: bold; }
+
+/* Mobile Responsive Layout */
+@media screen and (max-width: 650px) {
+.page { width: 100%; height: auto; min-height: 100vh; }
+header { flex-wrap: wrap; gap: 12px; }
+.hero h1 { font-size: 25px; }
+.menu { grid-template-columns: 1fr; }
+.menu-card img { height: 160px; }
+.about { grid-template-columns: 1fr; }
+.booking form { grid-template-columns: 1fr; }
+.filters { flex-wrap: wrap; }
+.bottom { grid-template-columns: 1fr; }
+.bottom-photo { height: 170px; }
+.bottom-details { padding: 18px; }
+}
+
+/* A4 Print */
+@media print {
+html, body { width: 210mm; height: 297mm; background: white; }
+.page { width: 210mm; height: 297mm; margin: 0; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.menu { grid-template-columns: repeat(3, 1fr); }
+.about { grid-template-columns: 1.2fr .8fr; }
+.booking form { grid-template-columns: 1fr 1fr 1fr auto; }
+.bottom { grid-template-columns: 42% 58%; }
+.menu-card { transform: none !important; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+<!-- Header -->
+<header id="home">
+<div class="logo">LUMIÈRE</div>
+<nav aria-label="Main navigation">
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">Our Story</a>
+<a href="#booking">Book a Table</a>
+</nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+<img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1800&q=90" alt="Fresh coffee at a cafe" onerror="this.onerror=null;this.src='https://placehold.co/1200x600/765746/ffffff?text=Lumiere+Cafe';">
+<div class="hero-content">
+<span class="eyebrow">COFFEE • CULTURE • COMFORT</span>
+<h1>Where every cup<br>tells a story.</h1>
+<p>Freshly brewed coffee, handcrafted delights and a space made for meaningful moments.</p>
+<div><a href="#menu" class="button">EXPLORE OUR MENU</a></div>
+</div>
+</section>
+
+<!-- Menu -->
+<section id="menu">
+<h2 class="section-title">Our Signature Selection</h2>
+<div class="filters">
+<button class="filter-btn active" data-filter="all">All</button>
+<button class="filter-btn" data-filter="coffee">Coffee</button>
+<button class="filter-btn" data-filter="bakery">Bakery</button>
+<button class="filter-btn" data-filter="dessert">Desserts</button>
+</div>
+<div class="menu">
+<article class="menu-card" data-category="coffee">
+<img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=1000&q=90" alt="Iced caramel coffee" onerror="this.onerror=null;this.src='https://placehold.co/500x350/d9c2a9/4b3028?text=Caramel+Latte';">
+<h3>Caramel Latte</h3>
+<p>Smooth espresso with creamy caramel notes.</p>
+<span class="price">₹220</span>
+</article>
+<article class="menu-card" data-category="bakery">
+<img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=1000&q=90" alt="Freshly baked croissant" onerror="this.onerror=null;this.src='https://placehold.co/500x350/d9c2a9/4b3028?text=Croissant';">
+<h3>Butter Croissant</h3>
+<p>Golden, flaky and freshly baked goodness.</p>
+<span class="price">₹180</span>
+</article>
+<article class="menu-card" data-category="dessert">
+<img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=1000&q=90" alt="Chocolate brownie" onerror="this.onerror=null;this.src='https://placehold.co/500x350/d9c2a9/4b3028?text=Brownie';">
+<h3>Fudge Brownie</h3>
+<p>Rich chocolate dessert with a soft centre.</p>
+<span class="price">₹200</span>
+</article>
+</div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+<div>
+<h2>More Than Just Coffee.</h2>
+<p>Lumière is a fictional cafe concept celebrating good coffee, warm conversations and thoughtful design. Every detail is crafted to make your everyday moments special.</p>
+</div>
+<div class="about-quote">"Good coffee.<br>Great company."</div>
+</section>
+
+<!-- Reservation -->
+<section class="booking" id="booking">
+<h2>Reserve Your Perfect Moment</h2>
+<form id="bookingForm">
+<input type="text" placeholder="Your Name" aria-label="Your Name" required>
+<input type="date" aria-label="Reservation Date" required>
+<select aria-label="Number of Guests" required>
+<option value="">Guests</option>
+<option>1 Guest</option>
+<option>2 Guests</option>
+<option>3 Guests</option>
+<option>4 Guests</option>
+</select>
+<button type="submit">RESERVE</button>
+</form>
+<p id="bookingMessage" aria-live="polite"></p>
+</section>
+
+<!-- Cafe Experience With Image -->
+<section class="bottom" id="experience">
+<div class="bottom-photo">
+<img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1200&q=90" alt="Cozy coffee shop atmosphere" onerror="this.onerror=null;this.src='https://placehold.co/1000x500/8b6146/ffffff?text=Lumiere+Cafe';">
+</div>
+<div class="bottom-details">
+<span class="bottom-label">THE LUMIÈRE EXPERIENCE</span>
+<h2>A Place to Slow Down.</h2>
+<p>Step into a world of warm aromas, cozy corners and beautiful moments. Whether you're here for your morning coffee or an evening with friends, every visit feels special.</p>
+<div class="bottom-features">
+<span>☕ Artisan Coffee</span>
+<span>✦ Cozy Ambience</span>
+<span>♡ Sweet Moments</span>
+</div>
+</div>
+</section>
+</main>
+
+<script>
+// Interactive menu filtering
+const buttons = document.querySelectorAll(".filter-btn");
+const cards = document.querySelectorAll(".menu-card");
+buttons.forEach(function(button) {
+button.addEventListener("click", function() {
+buttons.forEach(function(item) { item.classList.remove("active"); });
+button.classList.add("active");
+const selected = button.getAttribute("data-filter");
+cards.forEach(function(card) {
+const category = card.getAttribute("data-category");
+if (selected === "all" || selected === category) {
+card.classList.remove("hidden");
+} else {
+card.classList.add("hidden");
+}
+});
+});
+});
+
+// Demo reservation form
+document.getElementById("bookingForm").addEventListener("submit", function(event) {
+event.preventDefault();
+document.getElementById("bookingMessage").textContent = "Reservation details validated. " + "This is a demo; no booking was made.";
+this.reset();
+});
+</script>
+</body>
+</html>

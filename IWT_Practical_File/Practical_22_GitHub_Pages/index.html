@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NOVA - A modern student developer portfolio">
+<title>NOVA | Developer Portfolio</title>
+<style>
+*{box-sizing:border-box}
+@page{size:A4 portrait;margin:0}
+:root{--navy:#0b1528;--panel:#13233a;--cyan:#57e5df;--white:#f5f8ff;--muted:#a9bdd0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#dce4ec;font-family:Arial,sans-serif;color:var(--white)}
+.page{width:210mm;min-height:297mm;margin:auto;padding:10mm;background:var(--navy);display:flex;flex-direction:column;gap:16px}
+/* Header */
+header{display:flex;justify-content:space-between;align-items:center;padding-bottom:13px;border-bottom:1px solid #29415a}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px}
+.logo span{color:var(--cyan)}
+nav{display:flex;gap:17px}
+nav a{color:var(--muted);text-decoration:none;font-size:11px}
+nav a:hover{color:var(--cyan)}
+/* Hero */
+.hero{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:20px;background:linear-gradient(120deg,#13233a,#172f46);padding:28px;border-radius:12px}
+.eyebrow{color:var(--cyan);font-size:10px;font-weight:bold;letter-spacing:2px}
+.hero h1{font-size:35px;line-height:1.1;margin:12px 0}
+.hero h1 span{color:var(--cyan)}
+.hero p{color:var(--muted);font-size:12px;line-height:1.7}
+.hero-art{width:145px;height:145px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#57e5df,#217e99 55%,#13233a 75%);display:flex;justify-content:center;align-items:center;margin:auto;box-shadow:0 0 35px #57e5df44}
+.hero-art span{font-size:49px;font-weight:900;color:white}
+.btn{display:inline-block;background:var(--cyan);color:var(--navy);padding:11px 17px;text-decoration:none;border-radius:5px;font-size:11px;font-weight:bold;margin-top:10px}
+.btn:hover{background:white}
+.section-title{font-size:20px;margin:0 0 12px}
+.section-title span{color:var(--cyan)}
+/* About */
+.about{background:var(--panel);padding:18px;border-radius:9px}
+.about p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.skill{background:var(--panel);padding:18px 10px;border-radius:8px;text-align:center;border:1px solid #27425a}
+.skill-icon{font-size:27px;margin-bottom:10px}
+.skill h3{font-size:13px;margin:0}
+.skill p{font-size:10px;color:var(--muted);margin:7px 0 0}
+/* Projects */
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.project{background:var(--panel);border-radius:9px;overflow:hidden}
+.project-visual{height:100px;display:flex;justify-content:center;align-items:center;font-size:40px}
+.visual-one{background:linear-gradient(130deg,#185f7c,#29a3a1)}
+.visual-two{background:linear-gradient(130deg,#533d8c,#a05fc3)}
+.project-content{padding:14px}
+.project h3{font-size:14px;margin:0 0 7px}
+.project p{font-size:11px;color:var(--muted);line-height:1.6;margin:0}
+/* Contact */
+.contact{flex:1;min-height:0;background:linear-gradient(110deg,#173b50,#15565d);padding:19px;border-radius:9px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.contact h2{font-size:21px;margin:0 0 9px}
+.contact p{font-size:11px;line-height:1.6;color:#d4f2f1;margin:0}
+.contact .btn{background:white;white-space:nowrap}
+/* Responsive */
+@media screen and (max-width:650px){.page{width:100%;min-height:100vh}header{flex-wrap:wrap;gap:12px}.hero{grid-template-columns:1fr}.hero-art{width:110px;height:110px}.skills{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}.contact{flex-direction:column;align-items:flex-start}}
+/* A4 Print */
+@media print{html,body{width:210mm;height:297mm;background:white}.page{width:210mm;height:297mm;min-height:297mm;height:297mm;margin:0;overflow:hidden;print-color-adjust:exact;-webkit-print-color-adjust:exact}.hero{grid-template-columns:1.3fr .7fr}.skills{grid-template-columns:repeat(4,1fr)}.projects{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<main class="page">
+<!-- Navigation -->
+<header id="home">
+<div class="logo">NOVA<span>.</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<!-- Hero -->
+<section class="hero">
+<div>
+<div class="eyebrow">STUDENT DEVELOPER PORTFOLIO</div>
+<h1>Building ideas<br>into <span>reality.</span></h1>
+<p>A passionate computer science student exploring web development, programming and creative digital experiences.</p>
+<a href="#projects" class="btn">VIEW MY WORK</a>
+</div>
+<div class="hero-art"><span>&lt;/&gt;</span></div>
+</section>
+<!-- About -->
+<section class="about" id="about">
+<h2 class="section-title">01 / <span>About Me</span></h2>
+<p>Hello! I'm a student developer interested in building clean, responsive and user-friendly websites. I enjoy learning HTML, CSS, JavaScript and programming concepts while improving my technical skills through practical projects.</p>
+</section>
+<!-- Skills -->
+<section id="skills">
+<h2 class="section-title">02 / <span>Technical Skills</span></h2>
+<div class="skills">
+<div class="skill">
+<div class="skill-icon">🌐</div>
+<h3>HTML5</h3>
+<p>Web Structure</p>
+</div>
+<div class="skill">
+<div class="skill-icon">🎨</div>
+<h3>CSS3</h3>
+<p>Web Styling</p>
+</div>
+<div class="skill">
+<div class="skill-icon">⚡</div>
+<h3>JavaScript</h3>
+<p>Interactivity</p>
+</div>
+<div class="skill">
+<div class="skill-icon">💻</div>
+<h3>C Language</h3>
+<p>Programming</p>
+</div>
+</div>
+</section>
+<!-- Projects -->
+<section id="projects">
+<h2 class="section-title">03 / <span>Featured Projects</span></h2>
+<div class="projects">
+<article class="project">
+<div class="project-visual visual-one">🌍</div>
+<div class="project-content">
+<h3>Travel Explorer</h3>
+<p>A responsive travel website displaying destinations with modern layouts.</p>
+</div>
+</article>
+<article class="project">
+<div class="project-visual visual-two">📚</div>
+<div class="project-content">
+<h3>Student Dashboard</h3>
+<p>A student portal showcasing courses, academic information and interactive forms.</p>
+</div>
+</article>
+</div>
+</section>
+<!-- Contact -->
+<section class="contact" id="contact">
+<div>
+<h2>Let's Build Something Great.</h2>
+<p>Interested in web development, technology and creative projects? Explore my work and connect through my GitHub profile.</p>
+</div>
+<a href="https://github.com/emanmann1313-beep/IWT-HTML-CSS" target="_blank" rel="noopener noreferrer" class="btn">VISIT GITHUB</a>
+</section>
+</main>
+</body>
+</html>

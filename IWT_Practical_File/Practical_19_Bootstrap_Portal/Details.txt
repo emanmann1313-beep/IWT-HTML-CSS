@@ -1,0 +1,25 @@
+Practical 19 - Bootstrap Portal
+
+
+
+Aim: Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components. 
+
+Theory: Bootstrap is a front-end framework used to develop responsive and user-friendly websites. It provides ready-made components that simplify webpage designing and reduce the need for writing additional CSS.
+
+Navbar: Creates a navigation bar containing links to different webpage sections.
+
+Responsive Navigation: Allows the navigation bar to adjust according to different screen sizes.
+
+Forms: Used to collect information through input fields and other controls.
+
+Buttons: Provide clickable elements to perform actions.
+
+Cards: Display information in separate sections with headings, text and other content.
+
+Grid System: Organizes webpage content into rows and columns.
+
+Container: Provides proper alignment and spacing for webpage content.
+
+Utility Classes: Apply styling such as margins, padding, colors and alignment.
+
+These Bootstrap components help create a well-organized student portal interface that is responsive, attractive and easy to navigate.

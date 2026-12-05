@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NOVA 2.0 - An accessible and responsive student developer portfolio.">
+<title>NOVA 2.0 | Updated Portfolio</title>
+<style>
+* { box-sizing: border-box; }
+@page { size: A4 portrait; margin: 0; }
+:root { --navy: #132a42; --teal: #167d88; --mint: #6de0d5; --white: #ffffff; --bg: #f3f6f9; --muted: #607385; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, sans-serif; background: #e2e8ee; color: var(--navy); }
+.page { width: 210mm; min-height: 297mm; margin: auto; padding: 9mm; background: var(--bg); display: flex; flex-direction: column; gap: 12px; }
+
+/* Accessible Navigation */
+.skip-link { position: absolute; left: -9999px; background: var(--navy); color: white; padding: 10px; z-index: 10; }
+.skip-link:focus { left: 10px; top: 10px; }
+header { background: white; padding: 14px 16px; border-radius: 9px; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 24px; font-weight: 900; }
+.logo span { color: var(--teal); }
+nav { display: flex; gap: 16px; }
+nav a { color: var(--navy); text-decoration: none; font-size: 11px; }
+nav a:hover, nav a:focus-visible { color: var(--teal); text-decoration: underline; }
+:focus-visible { outline: 3px solid #e0a34f; outline-offset: 3px; }
+
+/* Hero */
+.hero { background: linear-gradient(110deg, #132a42, #24516a); color: white; border-radius: 10px; padding: 26px; }
+.label { color: var(--mint); font-size: 10px; font-weight: bold; letter-spacing: 1.5px; }
+.hero h1 { font-size: 29px; line-height: 1.15; margin: 10px 0; }
+.hero p { font-size: 12px; color: #cfdee8; line-height: 1.7; max-width: 480px; }
+.button { display: inline-block; background: var(--mint); color: #102b35; font-size: 11px; font-weight: bold; text-decoration: none; border-radius: 5px; padding: 11px 16px; margin-top: 7px; }
+.button:hover { background: white; }
+.section-title { font-size: 19px; margin: 0 0 12px; }
+
+/* Statistics */
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.stat { background: white; border-radius: 8px; padding: 17px; border: 1px solid #dce6ed; }
+.stat strong { display: block; font-size: 25px; color: var(--teal); }
+.stat span { color: var(--muted); font-size: 11px; }
+
+/* Improvements */
+.improvements { background: white; border-radius: 9px; padding: 18px; }
+.improvement-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.improvement { background: #eef6f5; padding: 12px; border-radius: 6px; }
+.improvement h3 { font-size: 13px; margin: 0 0 7px; }
+.improvement p { font-size: 11px; line-height: 1.5; color: var(--muted); margin: 0; }
+
+/* Projects */
+.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.project { background: white; border-radius: 8px; overflow: hidden; border: 1px solid #dce6ed; }
+.project-art { height: 90px; display: flex; align-items: center; justify-content: center; font-size: 34px; }
+.art-one { background: #d3efea; }
+.art-two { background: #dfe5fa; }
+.art-three { background: #f7e4d6; }
+.project-body { padding: 12px; }
+.project h3 { font-size: 13px; margin: 0 0 7px; }
+.project p { font-size: 10px; line-height: 1.5; color: var(--muted); margin: 0; }
+
+/* Maintenance Checklist */
+.maintenance { background: #e0f0ee; padding: 17px; border-left: 4px solid var(--teal); border-radius: 7px; }
+.maintenance h2 { font-size: 17px; margin: 0 0 12px; }
+.check-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.check { font-size: 11px; line-height: 1.5; }
+.check span { color: var(--teal); font-weight: bold; }
+
+/* Contact */
+.contact { background: var(--navy); color: white; border-radius: 8px; padding: 18px; flex: 0 0 auto; min-height: 75px; display: flex; flex-direction: column; justify-content: center; }
+.contact h2 { font-size: 18px; margin: 0 0 8px; }
+.contact p { color: #cfdee8; font-size: 11px; line-height: 1.6; margin: 0; }
+.contact a { color: var(--mint); }
+
+/* Responsive Layout */
+@media screen and (max-width: 650px) {
+.page { width: 100%; min-height: 100vh; }
+header { flex-wrap: wrap; gap: 12px; }
+.stats, .projects { grid-template-columns: 1fr; }
+.improvement-grid, .check-grid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+html { scroll-behavior: auto; }
+}
+
+/* Print Layout */
+@media print {
+html, body { width: 210mm; height: 297mm; background: white; }
+.page { width: 210mm; height: 297mm; min-height: 297mm; height: 297mm; margin: 0; overflow: hidden; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.stats, .projects { grid-template-columns: repeat(3, 1fr); }
+.improvement-grid, .check-grid { grid-template-columns: 1fr 1fr; }
+.skip-link { display: none; }
+}
+</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<div class="page">
+
+<!-- Header -->
+<header>
+<div class="logo">NOVA <span>2.0</span></div>
+<nav aria-label="Main navigation">
+<a href="#home">Home</a>
+<a href="#improvements">Updates</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main id="main-content">
+
+<!-- Hero -->
+<section class="hero" id="home">
+<div class="label">PORTFOLIO / UPDATED EDITION</div>
+<h1>Better Design.<br>Better Experience.</h1>
+<p>Welcome to NOVA 2.0, an updated student developer portfolio with improved accessibility, cleaner layouts and responsive design.</p>
+<a href="#improvements" class="button">EXPLORE UPDATES</a>
+</section>
+
+<!-- Statistics -->
+<section class="stats" style="margin-top:12px">
+<div class="stat"><strong>04</strong><span>Core Skills</span></div>
+<div class="stat"><strong>03</strong><span>Sample Projects</span></div>
+<div class="stat"><strong>100%</strong><span>Responsive Design Goal</span></div>
+</section>
+
+<!-- Improvements -->
+<section class="improvements" id="improvements" style="margin-top:12px">
+<h2 class="section-title">What's New in NOVA 2.0?</h2>
+<div class="improvement-grid">
+<article class="improvement">
+<h3>✓ Semantic HTML</h3>
+<p>Clear headings, navigation, main content and sections.</p>
+</article>
+<article class="improvement">
+<h3>✓ Accessibility</h3>
+<p>Keyboard focus indicators and skip navigation support.</p>
+</article>
+<article class="improvement">
+<h3>✓ Responsive Layout</h3>
+<p>Flexible grids for mobile and desktop devices.</p>
+</article>
+<article class="improvement">
+<h3>✓ Performance</h3>
+<p>Lightweight CSS and no external image dependencies.</p>
+</article>
+</div>
+</section>
+
+<!-- Projects -->
+<section id="projects" style="margin-top:12px">
+<h2 class="section-title">Updated Project Collection</h2>
+<div class="projects">
+<article class="project">
+<div class="project-art art-one" aria-hidden="true">🌍</div>
+<div class="project-body">
+<h3>Travel Website</h3>
+<p>Responsive destination showcase using CSS grids.</p>
+</div>
+</article>
+<article class="project">
+<div class="project-art art-two" aria-hidden="true">💻</div>
+<div class="project-body">
+<h3>Student Portal</h3>
+<p>Academic dashboard with modern interface.</p>
+</div>
+</article>
+<article class="project">
+<div class="project-art art-three" aria-hidden="true">🎨</div>
+<div class="project-body">
+<h3>Digital Gallery</h3>
+<p>Creative art gallery with animated elements.</p>
+</div>
+</article>
+</div>
+</section>
+</main>
+
+<!-- Maintenance Checklist -->
+<section class="maintenance">
+<h2>Website Maintenance Checklist</h2>
+<div class="check-grid">
+<div class="check"><span>✓</span> Update website content</div>
+<div class="check"><span>✓</span> Review navigation links</div>
+<div class="check"><span>✓</span> Validate HTML and CSS</div>
+<div class="check"><span>✓</span> Check accessibility</div>
+<div class="check"><span>✓</span> Test responsive layouts</div>
+<div class="check"><span>✓</span> Publish updates to GitHub</div>
+</div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+<h2>Keep Learning. Keep Building.</h2>
+<p>Explore my updated portfolio and discover new development projects. Visit <a href="https://github.com/">GitHub</a> to learn more.</p>
+</section>
+</div>
+</body>
+</html>

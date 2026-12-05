@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CampusConnect Student Portal</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+@page{size:A4 portrait;margin:0}
+body{margin:0;background:#e9e5f1;font-family:Arial,sans-serif;color:#30264c}
+.page{width:210mm;height:297mm;margin:auto;padding:8mm;background:#f1eff9;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.topbar{background:white;border-radius:9px;padding:14px 17px}
+.brand{font-size:22px;font-weight:800;letter-spacing:-.8px}
+.brand span{color:#8264d8}
+.nav-link{font-size:11px;color:#665b7c}
+.nav-link:hover{color:#8264d8}
+.avatar{width:35px;height:35px;background:#e8dfff;color:#654bb0;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:12px}
+.welcome{background:linear-gradient(115deg,#382b5c,#6953a0);color:white;padding:24px;border-radius:12px}
+.welcome h1{font-size:27px;font-weight:bold;margin:8px 0}
+.welcome p{color:#e5ddf6;font-size:12px;margin:0}
+.eyebrow{color:#cbb9ff;font-size:10px;letter-spacing:1.5px;font-weight:bold}
+.stat-card{background:white;border-radius:9px;padding:17px;height:100%;border:1px solid #e5dff0}
+.stat-card strong{display:block;font-size:25px;color:#654bb0}
+.stat-card span{font-size:11px;color:#70668b}
+.section-title{font-size:18px;font-weight:bold;margin:0 0 10px}
+.panel{background:white;border-radius:9px;padding:17px;height:100%;border:1px solid #e5dff0}
+.course{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #eee9f5}
+.course:last-child{border-bottom:0}
+.course h3{font-size:12px;font-weight:bold;margin:0 0 4px}
+.course p{font-size:10px;color:#70668b;margin:0}
+.course-badge{font-size:10px;background:#f0eaff;color:#654bb0;border-radius:5px;padding:6px 8px}
+.form-label{font-size:11px;font-weight:bold}
+.form-control,.form-select{font-size:11px;padding:9px;background:#f9f7fd;border-color:#e1d9ef}
+.submit-btn{background:#8264d8;border:none;color:white;font-size:11px;font-weight:bold;padding:10px}
+.submit-btn:hover{background:#654bb0;color:white}
+.table{font-size:11px;margin:0}
+.table th{color:#654bb0;background:#f1eff9}
+.table td,.table th{padding:10px}
+.notice{background:#e8e0fa;border-left:4px solid #8264d8;border-radius:6px;padding:14px;flex:1}
+.notice h2{font-size:15px;font-weight:bold;margin-bottom:8px}
+.notice p{font-size:11px;line-height:1.6;margin:0}
+footer{border-top:1px solid #d8d0e7;padding-top:9px;font-size:10px;color:#70668b}
+@media screen and (max-width:650px){.page{width:100%;height:auto;min-height:100vh}.topbar{flex-wrap:wrap;gap:10px}}
+@media print{html,body{width:210mm;height:297mm;background:white}.page{width:210mm;height:297mm;margin:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}.stats-row>div{width:33.3333%!important}.dashboard-row>div{width:50%!important}}
+</style>
+</head>
+<body>
+<main class="page">
+<!-- Bootstrap Navbar -->
+<header class="topbar d-flex justify-content-between align-items-center">
+<div class="brand">Campus<span>Connect</span></div>
+<nav class="d-flex gap-2">
+<a class="nav-link" href="#dashboard">Dashboard</a>
+<a class="nav-link" href="#courses">Courses</a>
+<a class="nav-link" href="#timetable">Timetable</a>
+</nav>
+<div class="avatar">ST</div>
+</header>
+<!-- Welcome Banner -->
+<section class="welcome" id="dashboard">
+<div class="eyebrow">STUDENT DASHBOARD / 2026</div>
+<h1>Welcome back, Student!</h1>
+<p>Track your academic journey, manage assignments and stay organized.</p>
+</section>
+<!-- Statistics -->
+<section class="row g-3 stats-row">
+<div class="col-4"><div class="stat-card"><strong>85%</strong><span>Overall Attendance</span></div></div>
+<div class="col-4"><div class="stat-card"><strong>06</strong><span>Enrolled Courses</span></div></div>
+<div class="col-4"><div class="stat-card"><strong>03</strong><span>Pending Assignments</span></div></div>
+</section>
+<!-- Courses + Form -->
+<section class="row g-3 dashboard-row">
+<div class="col-6" id="courses">
+<div class="panel">
+<h2 class="section-title">My Courses</h2>
+<div class="course"><div><h3>Web Development</h3><p>HTML, CSS and Bootstrap</p></div><span class="course-badge">Active</span></div>
+<div class="course"><div><h3>C Programming</h3><p>Logic and problem solving</p></div><span class="course-badge">Active</span></div>
+<div class="course"><div><h3>Mathematics</h3><p>Calculus and matrices</p></div><span class="course-badge">Active</span></div>
+<div class="course"><div><h3>Communication Skills</h3><p>Professional development</p></div><span class="course-badge">Active</span></div>
+</div>
+</div>
+<div class="col-6">
+<div class="panel">
+<h2 class="section-title">Assignment Submission</h2>
+<form id="assignmentForm">
+<div class="mb-3">
+<label class="form-label">Select Subject</label>
+<select class="form-select" required>
+<option value="">Choose Subject</option>
+<option>Web Development</option>
+<option>C Programming</option>
+<option>Mathematics</option>
+</select>
+</div>
+<div class="mb-3">
+<label class="form-label">Assignment Title</label>
+<input type="text" class="form-control" placeholder="Enter title" required>
+</div>
+<div class="mb-3">
+<label class="form-label">Upload Assignment</label>
+<input type="file" class="form-control" required>
+</div>
+<button type="submit" class="btn submit-btn w-100">SUBMIT ASSIGNMENT</button>
+<p id="formMessage" class="small mt-2 mb-0"></p>
+</form>
+</div>
+</div>
+</section>
+<!-- Timetable -->
+<section id="timetable">
+<h2 class="section-title">Weekly Class Schedule</h2>
+<div class="panel p-2">
+<table class="table table-bordered table-striped text-center align-middle">
+<thead><tr><th>Day</th><th>9:00 AM</th><th>11:00 AM</th><th>2:00 PM</th></tr></thead>
+<tbody>
+<tr><td>Monday</td><td>Web Tech</td><td>C Language</td><td>Maths</td></tr>
+<tr><td>Tuesday</td><td>Maths</td><td>Web Tech</td><td>Lab</td></tr>
+<tr><td>Wednesday</td><td>C Language</td><td>Maths</td><td>Web Tech</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Announcement -->
+<section class="notice">
+<h2>Academic Notice Board</h2>
+<p>Stay updated with upcoming practical submissions, class activities, assessments and academic announcements. Check your student dashboard regularly for important course information.</p>
+</section>
+<footer class="d-flex justify-content-between">
+<span>CampusConnect | Student Portal</span>
+<span>IWT PRACTICAL 37–38 | 2026</span>
+</footer>
+</main>
+<script>
+document.getElementById("assignmentForm").addEventListener("submit",function(event){
+event.preventDefault();
+document.getElementById("formMessage").textContent="Demo submission recorded locally. "+"No file was uploaded to a server.";
+this.reset();
+});
+</script>
+</body>
+</html>

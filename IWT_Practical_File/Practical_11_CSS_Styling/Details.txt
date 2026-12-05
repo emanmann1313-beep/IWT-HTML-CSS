@@ -1,0 +1,120 @@
+Practical 11 - CSS Styling
+
+
+
+Aim: To create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Theory: 
+
+CSS (Cascading Style Sheets) is a stylesheet language used to control the appearance and layout of HTML webpages. It helps developers make websites attractive, organised, readable and user-friendly.
+
+CSS can be applied to HTML documents in three different ways:
+
+1. Inline CSS:
+
+Inline CSS is applied directly to an HTML element using the style attribute. It is used to apply styling to a specific element.
+
+Example:
+<h1 style="color:red;">Welcome</h1>
+
+2. Internal CSS:
+
+Internal CSS is written inside the <style> tag within the <head> section of an HTML document. It is useful when styling a single webpage.
+
+Example:
+<style>h1 { color: blue; }</style>
+
+3. External CSS:
+
+External CSS is written in a separate .css file and connected to an HTML document using the <link> tag. It allows the same stylesheet to be used across multiple webpages.
+
+Example:
+<link rel="stylesheet" href="style.css">
+
+CSS Selectors:
+
+Element Selector: Selects HTML elements using their tag names.
+
+Class Selector: Selects elements using a class name beginning with a dot (.).
+
+ID Selector: Selects an element using an ID beginning with a hash (#).
+
+Universal Selector: Selects all HTML elements using *.
+
+CSS Properties:
+
+color: Changes text colour.
+
+background-color: Changes background colour.
+
+font-size: Controls text size.
+
+font-family: Defines the font style.
+
+text-align: Aligns text.
+
+padding: Adds space inside an element.
+
+margin: Adds space outside an element.
+
+border: Adds a border around an element.
+
+CSS uses units such as pixels (px), percentages (%), and rem to control dimensions and spacing.
+
+By combining all three CSS methods, developers can create attractive and well-structured webpages.
+
+Explanation of Code:
+
+<!DOCTYPE html> – Declares the document as an HTML5 document.
+
+<html> – Defines the root element of the webpage.
+
+<head> – Contains metadata, title and stylesheet information.
+
+<link> – Connects the external CSS file named style.css.
+
+<style> – Contains internal CSS rules for headings, paragraphs and highlighted sections.
+
+style attribute – Applies inline CSS directly to individual HTML elements.
+
+* – Universal selector that applies styling to all elements.
+
+h2 – Element selector used to style all second-level headings.
+
+.program-card – Class selector used to style programme cards.
+
+#announcement – ID selector used to style a specific announcement.
+
+color and background-color – Control text and background colours.
+
+font-size and font-family – Control typography.
+
+margin and padding – Control spacing around and inside elements.
+
+border – Adds borders to webpage elements.
+
+@media – Applies responsive styling for smaller screen sizes.
+
+Procedure:
+
+Open Visual Studio Code.
+
+Create a folder named Experiment11.
+
+Create an HTML file named index.html.
+
+Create an external stylesheet named style.css.
+
+Write the HTML structure and connect the external stylesheet using the <link> tag.
+
+Apply inline CSS using the style attribute.
+
+Apply internal CSS using the <style> tag inside the <head> section.
+
+Write external CSS rules in the separate stylesheet.
+
+Demonstrate element, class, ID and universal selectors.
+
+Save both files and open index.html in Google Chrome.
+
+Observe the webpage and verify that all three CSS methods are working.

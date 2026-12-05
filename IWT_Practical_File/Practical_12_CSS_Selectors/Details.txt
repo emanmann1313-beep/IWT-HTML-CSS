@@ -1,0 +1,55 @@
+Practical 12 - CSS Selectors
+
+
+
+Aim: To create a student profile webpage and apply different CSS selectors, including element, class, ID and combined selectors, to style webpage elements.
+
+Theory: 
+
+CSS selectors are patterns used to select HTML elements and apply styles to them.
+
+Element Selector: Selects HTML elements by their tag name, such as h1, p and body.
+
+Class Selector: Selects elements using a class name beginning with a dot (.). It can be applied to multiple elements.
+
+ID Selector: Selects a unique element using an ID beginning with #.
+
+Combined Selector: Selects elements based on a combination of selectors, such as header h1 or .profile p.
+
+Purpose: Selectors help developers apply consistent formatting, control webpage appearance and organize CSS efficiently.
+
+Explanation:
+
+HTML is used to create the structure of the student profile webpage.
+
+The <header> tag displays the webpage heading.
+
+The <nav> tag creates navigation links.
+
+The <section> tag divides content into different parts.
+
+The <img> tag displays the student's profile photograph.
+
+The <table> tag displays educational details.
+
+The <div> tag groups related elements.
+
+CSS is used to style and decorate the webpage.
+
+Universal, element, class and ID selectors apply different styles.
+
+Combined selectors target specific HTML elements.
+
+Colours, fonts, borders and spacing improve appearance.
+
+Flexbox arranges content neatly on the webpage.
+
+Media queries make the webpage responsive.
+
+The <footer> tag displays the closing information.
+
+
+
+Notes:
+
+Referenced local files not supplied separately: 2610990477.jpg.jpg. Add original assets if available.

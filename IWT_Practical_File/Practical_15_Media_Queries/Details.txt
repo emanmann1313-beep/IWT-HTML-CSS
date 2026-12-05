@@ -1,0 +1,27 @@
+Practical 15 - Media Queries
+
+
+
+Aim: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Theory:
+
+Responsive Web Design is an approach used to create webpages that automatically adjust their layout according to different screen sizes, such as mobile phones, tablets and desktops.
+
+The main concepts used in responsive design are:
+
+Viewport Units: Units like vw and vh define sizes relative to the browser window.
+
+Relative Units: Units like %, em and rem help create flexible layouts.
+
+Breakpoints: Specific screen widths at which the webpage layout changes.
+
+Media Queries: CSS rules used to apply different styles for different screen sizes.
+
+Flexible Layout: Allows webpage elements to resize and rearrange according to available space.
+
+
+
+Notes:
+
+Referenced local files not supplied separately: stduents.jpg. Add original assets if available.
